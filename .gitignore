@@ -1,0 +1,7 @@
+
+best_model.h5
+training_artifacts/gravitational_lens_model.h5
+
+cleaned_DataLEns/
+images/
+training_artifacts/
